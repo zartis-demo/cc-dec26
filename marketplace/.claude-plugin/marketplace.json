@@ -1,0 +1,11 @@
+{
+  "name": "focus-workshop",
+  "owner": { "name": "Zartis workshop" },
+  "plugins": [
+    {
+      "name": "focus-team",
+      "source": "./plugins/focus-team",
+      "description": "The team's skills and reviewer agent from the Claude Code workshop."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": ["Bash(npm test)", "Bash(npm test *)"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          { "type": "command", "command": "node", "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/protect.mjs"] }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          { "type": "command", "command": "git log --oneline -5" }
+        ]
+      }
+    ]
+  }
+}
