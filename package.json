@@ -1,0 +1,10 @@
+{
+  "name": "cc-dec26",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practice repository for the Zartis Claude Code workshop: a tiny task list in plain HTML and JavaScript.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
